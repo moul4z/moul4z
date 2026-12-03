@@ -1,10 +1,10 @@
 # Daniel Moulaz
 
-Desenvolvo automações, integrações e agentes de IA que rodam em produção na MBC Negócios Digitais, onde sou estagiário de Operações, Automação e IA desde 06/2026. Também construo APIs e aplicações full stack com TypeScript, Node.js, Python e SQL, e curso Sistemas de Informação na UFOP.
+Coloco sistemas no ar e mantenho rodando: implantação, monitoramento e diagnóstico de incidentes pelos logs e pelos dados, com automações e agentes de IA para o que se repete. Isso roda em produção na MBC Negócios Digitais, onde sou estagiário de Operações, Automação e IA desde 06/2026. Também construo APIs e aplicações full stack com TypeScript, Node.js, Python e SQL, e curso Sistemas de Informação na UFOP.
 
 [Portfólio](https://moulaz.dev) · [LinkedIn](https://www.linkedin.com/in/daniel-moulaz/) · [E-mail](mailto:danielmoulaz7@gmail.com) · [Guia dos projetos](docs/PORTFOLIO.md)
 
-> EN: I build automations, integrations and AI agents that run in production at MBC, where I've been an operations, automation & AI intern since June 2026. I also build APIs and full-stack apps (TypeScript, Python, SQL) and study Information Systems at UFOP. Upper-intermediate English (B2); based in Minas Gerais, Brazil (UTC−3), open to remote roles. Portfolio: [moulaz.dev/en](https://moulaz.dev/en/).
+> EN: I get systems live and keep them running: implementation, monitoring and troubleshooting through logs and data, with automations and AI agents for the repetitive parts, in production at MBC, where I've been an operations, automation & AI intern since June 2026. I also build APIs and full-stack apps (TypeScript, Python, SQL) and study Information Systems at UFOP. Upper-intermediate English (B2); based in Minas Gerais, Brazil (UTC−3). Portfolio: [moulaz.dev/en](https://moulaz.dev/en/).
 
 ## Projetos em destaque
 
