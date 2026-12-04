@@ -1,10 +1,10 @@
 # Daniel Moulaz
 
-Coloco sistemas no ar e mantenho rodando: implantação, monitoramento e diagnóstico de incidentes pelos logs e pelos dados, com automações e agentes de IA para o que se repete. Isso roda em produção na MBC Negócios Digitais, onde sou estagiário de Operações, Automação e IA desde 06/2026. Também construo APIs e aplicações full stack com TypeScript, Node.js, Python e SQL, e curso Sistemas de Informação na UFOP.
+Coloco sistemas no ar e mantenho rodando: implantação, monitoramento e diagnóstico de incidentes pelos logs e pelos dados, com automações e agentes de IA para o que se repete. De 06/2026 a 12/2026 fiz isso em produção na MBC Negócios Digitais, como estagiário de Operações, Automação e IA. Também construo APIs e aplicações full stack com TypeScript, Node.js, Python e SQL, e curso Sistemas de Informação na UFOP.
 
 [Portfólio](https://moulaz.dev) · [LinkedIn](https://www.linkedin.com/in/daniel-moulaz/) · [E-mail](mailto:danielmoulaz7@gmail.com) · [Guia dos projetos](docs/PORTFOLIO.md)
 
-> EN: I get systems live and keep them running: implementation, monitoring and troubleshooting through logs and data, with automations and AI agents for the repetitive parts, in production at MBC, where I've been an operations, automation & AI intern since June 2026. I also build APIs and full-stack apps (TypeScript, Python, SQL) and study Information Systems at UFOP. Upper-intermediate English (B2); based in Minas Gerais, Brazil (UTC−3). Portfolio: [moulaz.dev/en](https://moulaz.dev/en/).
+> EN: I get systems live and keep them running: implementation, monitoring and troubleshooting through logs and data, with automations and AI agents for the repetitive parts. From June to December 2026 I did this in production at MBC, as an operations, automation & AI intern. I also build APIs and full-stack apps (TypeScript, Python, SQL) and study Information Systems at UFOP. Upper-intermediate English (B2); based in Minas Gerais, Brazil (UTC−3). Portfolio: [moulaz.dev/en](https://moulaz.dev/en/).
 
 ## Projetos em destaque
 
@@ -19,17 +19,15 @@ Coloco sistemas no ar e mantenho rodando: implantação, monitoramento e diagnó
 
 Os READMEs informam o estágio atual e as limitações de cada projeto; SEPTEM, Aresta e SupportFlow AI também registram como usei IA no desenvolvimento.
 
-## No trabalho
+## Na MBC (06/2026 – 12/2026)
 - Agentes de IA para atendimento no WhatsApp/Chatwoot, com transferência para atendente humano
-- Assistente com RAG para dúvidas de alunos, com avaliação de respostas e custo via SQL (mais de 300 commits e mais de 70 PRs meus desde julho)
+- Assistente com RAG para dúvidas de alunos, com avaliação de respostas e custo via SQL (mais de 300 commits e mais de 70 PRs meus, de julho a dezembro)
 - Automações com n8n e integrações entre pagamento, CRM e área de membros
 - Automação de lançamentos: captação de leads em grupos de WhatsApp, aquecimento, lembretes de live, carrinho aberto e recuperação
 - Skills de Claude Code para tarefas recorrentes do time
 - Sistema interno unificado para quatro operações (React/TypeScript + Supabase)
 
 ## Contribuições
-
-[![Atualização da cobrinha](https://github.com/moul4z/moul4z/actions/workflows/snake.yml/badge.svg?branch=main)](https://github.com/moul4z/moul4z/actions/workflows/snake.yml)
 
 <picture>
   <source
