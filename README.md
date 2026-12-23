@@ -1,10 +1,10 @@
 # Daniel Moulaz
 
-Coloco sistemas no ar e mantenho rodando: implantação, monitoramento e diagnóstico de incidentes pelos logs e pelos dados, com automações e agentes de IA para o que se repete. De 06/2026 a 12/2026 fiz isso em produção na MBC Negócios Digitais, como estagiário de Operações, Automação e IA. Também construo APIs e aplicações full stack com TypeScript, Node.js, Python e SQL, e curso Sistemas de Informação na UFOP.
+Coloco sistemas no ar e mantenho rodando: implantação, monitoramento e diagnóstico de incidentes pelos logs e pelos dados, com automações e agentes de IA para o que se repete. Hoje sou Analista Técnico de Implantação na Emilia Vision, onde coloco uma plataforma de IA para funcionar em lojas de varejo e alimentação. Antes, de 06/2026 a 12/2026, fui estagiário de Operações, Automação e IA na MBC Negócios Digitais. Também construo APIs e aplicações full stack com TypeScript, Node.js, Python e SQL, e curso Sistemas de Informação na UFOP.
 
 [Portfólio](https://moulaz.dev) · [LinkedIn](https://www.linkedin.com/in/daniel-moulaz/) · [E-mail](mailto:danielmoulaz7@gmail.com) · [Guia dos projetos](docs/PORTFOLIO.md)
 
-> EN: I get systems live and keep them running: implementation, monitoring and troubleshooting through logs and data, with automations and AI agents for the repetitive parts. From June to December 2026 I did this in production at MBC, as an operations, automation & AI intern. I also build APIs and full-stack apps (TypeScript, Python, SQL) and study Information Systems at UFOP. Upper-intermediate English (B2); based in Minas Gerais, Brazil (UTC−3). Portfolio: [moulaz.dev/en](https://moulaz.dev/en/).
+> EN: I get systems live and keep them running: implementation, monitoring and troubleshooting through logs and data, with automations and AI agents for the repetitive parts. I am a Technical Implementation Analyst at Emilia Vision, where I get an AI platform working inside retail and food service stores. Before that, from June to December 2026, I was an operations, automation & AI intern at MBC. I also build APIs and full-stack apps (TypeScript, Python, SQL) and study Information Systems at UFOP. Upper-intermediate English (B2); based in Minas Gerais, Brazil (UTC−3). Portfolio: [moulaz.dev/en](https://moulaz.dev/en/).
 
 ## Projetos em destaque
 
@@ -18,6 +18,14 @@ Coloco sistemas no ar e mantenho rodando: implantação, monitoramento e diagnó
 | [Merid](https://github.com/moul4z/merid) | Tarefas e agenda para entender o que precisa ser feito e o que cabe no dia. **Expo · TypeScript · Supabase** | [Fluxo principal](https://github.com/moul4z/merid#experimente-o-fluxo-principal) · [Decisões técnicas](docs/PORTFOLIO.md#merid) |
 
 Os READMEs informam o estágio atual e as limitações de cada projeto; SEPTEM, Aresta e SupportFlow AI também registram como usei IA no desenvolvimento.
+
+## Na Emilia Vision (desde 11/2026)
+- Implantação remota de ponta a ponta: computador do caixa, microfone, câmeras e integração com o sistema de vendas
+- Integração com PDVs de vários fornecedores por banco de dados local, API, NFC-e e cupons impressos
+- Correções e novas integrações em Python, com testes, revisão e CI, com apoio de agentes de IA
+- Diagnóstico com logs, SQL e dados de produção, e suporte técnico por escrito aos clientes
+
+O código é privado, então não há link aqui.
 
 ## Na MBC (06/2026 – 12/2026)
 - Agentes de IA para atendimento no WhatsApp/Chatwoot, com transferência para atendente humano
